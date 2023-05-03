@@ -1,5 +1,5 @@
 # src
-## commands
+## [commands][commands]
 - dequeue.js
 > > * duo.js
 > > * help.js
