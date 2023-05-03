@@ -35,6 +35,6 @@
 
 # utils
 - updateQueueEmbed.js
-- writeToFile.js
+- [writeToFile.js](https://github.com/LeightonGuang/Q-bot/wiki/writeToFile.js)
 
 [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
