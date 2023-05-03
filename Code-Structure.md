@@ -1,8 +1,8 @@
 # src
 ## [[commands]]
 - dequeue.js
-> > * duo.js
-> > * help.js
+> - duo.js
+> - help.js
 > > * mod-help.js
 > > * mod.js
 > > * ping.js
