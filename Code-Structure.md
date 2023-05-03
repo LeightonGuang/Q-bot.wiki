@@ -1,6 +1,4 @@
-Welcome to the Q-bot wiki!
-
-* src
+# src
 > * commands
 > > * dequeue.js
 > > * duo.js
@@ -16,7 +14,7 @@ Welcome to the Q-bot wiki!
 > > * stack.js
 > > * trio.js
 
-> * event
+# event
 > > * pollButtons.js
 
 > * handlers
