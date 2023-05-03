@@ -1,6 +1,6 @@
 # src
-> * commands
-> > * dequeue.js
+## commands
+- dequeue.js
 > > * duo.js
 > > * help.js
 > > * mod-help.js
