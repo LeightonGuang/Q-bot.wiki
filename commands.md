@@ -1,1 +1,1 @@
-test
+the folder where all the slash(/) commands are saved
