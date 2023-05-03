@@ -1,4 +1,36 @@
 Welcome to the Q-bot wiki!
 
 * src
-> * index.js
+> * commands
+> > * dequeue.js
+> > * duo.js
+> > * help.js
+> > * mod-help.js
+> > * mod.js
+> > * ping.js
+> > * player-profile.js
+> > * poll.js
+> > * queue.js
+> > * setup.js
+> > * squad.js
+> > * stack.js
+> > * trio.js
+
+> * event
+> > * pollButtons.js
+
+> * handlers
+> > * privateVc
+> > > * newPrivateDuoVc.js
+> > > * newPrivateSquadVc.js
+> > > * newPrivateStackVc.js
+> > > * newPrivateTrioVc.js 
+
+> > * queueMatchHandler
+> > * 
+
+> * test
+
+> * utils
+
+* .env
