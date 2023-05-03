@@ -19,17 +19,22 @@
 ### event
 - pollButtons.js
 
-## handlers
-### privateVc
-> > > * newPrivateDuoVc.js
-> > > * newPrivateSquadVc.js
-> > > * newPrivateStackVc.js
-> > > * newPrivateTrioVc.js 
+### handlers
+#### privateVc
+- newPrivateDuoVc.js
+- newPrivateSquadVc.js
+- newPrivateStackVc.js
+- newPrivateTrioVc.js 
 
-### queueMatchHandler
-> > * 
+#### queueMatchHandler
+- duoRankQueueMatchHandler.js
+- fiveStackRankQueueHandler.js
+- oneVoneQueueHandler.js
+- tenMansQueueMatchHandler.js
+- trioRankQueueMatchHandler.js
 
 # utils
-
+- updateQueueEmbed.js
+- writeToFile.js
 
 [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
