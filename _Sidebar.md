@@ -31,4 +31,5 @@
 
 # utils
 
-# [.env] (https://github.com/LeightonGuang/Q-bot/wiki/.env)
+
+[.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
