@@ -34,7 +34,7 @@
 - trioRankQueueMatchHandler.js
 
 # utils
-- updateQueueEmbed.js
+- [updateQueueEmbed.js](https://github.com/LeightonGuang/Q-bot/wiki/updateQueueEmbed.js)
 - [writeToFile.js](https://github.com/LeightonGuang/Q-bot/wiki/writeToFile.js)
 
 [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
