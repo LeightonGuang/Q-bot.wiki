@@ -17,16 +17,16 @@
 # event
 > > * pollButtons.js
 
-> * handlers
-> > * privateVc
+# handlers
+## privateVc
 > > > * newPrivateDuoVc.js
 > > > * newPrivateSquadVc.js
 > > > * newPrivateStackVc.js
 > > > * newPrivateTrioVc.js 
 
-> > * queueMatchHandler
+## queueMatchHandler
 > > * 
 
-> * utils
+# utils
 
 > * [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
