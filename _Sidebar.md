@@ -1,23 +1,23 @@
 # Code Structure
 
 ## src
-## commands
+### commands
 - dequeue.js
-> - duo.js
-> - help.js
-> > * mod-help.js
-> > * mod.js
-> > * ping.js
-> > * player-profile.js
-> > * poll.js
-> > * queue.js
-> > * setup.js
-> > * squad.js
-> > * stack.js
-> > * trio.js
+- duo.js
+- help.js
+- mod-help.js
+- mod.js
+- ping.js
+- player-profile.js
+- poll.js
+- queue.js
+- setup.js
+- squad.js
+- stack.js
+- trio.js
 
-## event
-> > * pollButtons.js
+### event
+- pollButtons.js
 
 ## handlers
 ### privateVc
