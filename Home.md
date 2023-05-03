@@ -29,8 +29,6 @@ Welcome to the Q-bot wiki!
 > > * queueMatchHandler
 > > * 
 
-> * test
-
 > * utils
 
 * .env
