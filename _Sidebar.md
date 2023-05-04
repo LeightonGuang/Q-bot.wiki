@@ -7,7 +7,7 @@
 - [deploy-commands.js](https://github.com/LeightonGuang/Q-bot/wiki/deploy-commands.js)
 - [index.js](https://github.com/LeightonGuang/Q-bot/wiki/index.js)
 
-### commands
+> ### commands
 - [duo.js](https://github.com/LeightonGuang/Q-bot/wiki/duo.js)
 - [help.js](https://github.com/LeightonGuang/Q-bot/wiki/help.js)
 - [mod-help.js](https://github.com/LeightonGuang/Q-bot/wiki/mod-help.js)
@@ -21,10 +21,10 @@
 - [stack.js](https://github.com/LeightonGuang/Q-bot/wiki/stack.js)
 - [trio.js](https://github.com/LeightonGuang/Q-bot/wiki/trio.js)
 
-### event
+> ### event
 - pollButtons.js
 
-### handlers
+> ### handlers
 #### privateVc
 - newPrivateDuoVc.js
 - newPrivateSquadVc.js
