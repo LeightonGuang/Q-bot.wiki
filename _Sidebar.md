@@ -8,11 +8,11 @@
 - [index.js](https://github.com/LeightonGuang/Q-bot/wiki/index.js)
 
 > ### commands
-- [duo.js](https://github.com/LeightonGuang/Q-bot/wiki/duo.js)
-- [help.js](https://github.com/LeightonGuang/Q-bot/wiki/help.js)
-- [mod-help.js](https://github.com/LeightonGuang/Q-bot/wiki/mod-help.js)
-- [mod.js](https://github.com/LeightonGuang/Q-bot/wiki/mod.js)
-- [ping.js](https://github.com/LeightonGuang/Q-bot/wiki/ping.js)
+> - [duo.js](https://github.com/LeightonGuang/Q-bot/wiki/duo.js)
+> - [help.js](https://github.com/LeightonGuang/Q-bot/wiki/help.js)
+> - [mod-help.js](https://github.com/LeightonGuang/Q-bot/wiki/mod-help.js)
+> - [mod.js](https://github.com/LeightonGuang/Q-bot/wiki/mod.js)
+> - [ping.js](https://github.com/LeightonGuang/Q-bot/wiki/ping.js)
 - [player-profile.js](https://github.com/LeightonGuang/Q-bot/wiki/player-profile.js)
 - [poll.js](https://github.com/LeightonGuang/Q-bot/wiki/poll.js)
 - [queue.js](https://github.com/LeightonGuang/Q-bot/wiki/queue.js)
