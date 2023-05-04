@@ -13,23 +13,23 @@
 > - [mod-help.js](https://github.com/LeightonGuang/Q-bot/wiki/mod-help.js)
 > - [mod.js](https://github.com/LeightonGuang/Q-bot/wiki/mod.js)
 > - [ping.js](https://github.com/LeightonGuang/Q-bot/wiki/ping.js)
-- [player-profile.js](https://github.com/LeightonGuang/Q-bot/wiki/player-profile.js)
-- [poll.js](https://github.com/LeightonGuang/Q-bot/wiki/poll.js)
-- [queue.js](https://github.com/LeightonGuang/Q-bot/wiki/queue.js)
-- [setup.js](https://github.com/LeightonGuang/Q-bot/wiki/setup.js)
-- [squad.js](https://github.com/LeightonGuang/Q-bot/wiki/squad.js)
-- [stack.js](https://github.com/LeightonGuang/Q-bot/wiki/stack.js)
-- [trio.js](https://github.com/LeightonGuang/Q-bot/wiki/trio.js)
+> - [player-profile.js](https://github.com/LeightonGuang/Q-bot/wiki/player-profile.js)
+> - [poll.js](https://github.com/LeightonGuang/Q-bot/wiki/poll.js)
+> - [queue.js](https://github.com/LeightonGuang/Q-bot/wiki/queue.js)
+> - [setup.js](https://github.com/LeightonGuang/Q-bot/wiki/setup.js)
+> - [squad.js](https://github.com/LeightonGuang/Q-bot/wiki/squad.js)
+> - [stack.js](https://github.com/LeightonGuang/Q-bot/wiki/stack.js)
+> - [trio.js](https://github.com/LeightonGuang/Q-bot/wiki/trio.js)
 
 > ### event
-- pollButtons.js
+> - pollButtons.js
 
 > ### handlers
-#### privateVc
-- newPrivateDuoVc.js
-- newPrivateSquadVc.js
-- newPrivateStackVc.js
-- newPrivateTrioVc.js 
+> #### privateVc
+> > - newPrivateDuoVc.js
+> > - newPrivateSquadVc.js
+> > - newPrivateStackVc.js
+> > - newPrivateTrioVc.js 
 
 #### queueMatchHandler
 - duoRankQueueMatchHandler.js
