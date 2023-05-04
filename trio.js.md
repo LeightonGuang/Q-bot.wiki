@@ -6,7 +6,7 @@
 This command is for people to start a private trio vc.
 
 ## What it does
-- ask for the 2 members you want to duo with
+- ask for the 2 members you want to trio with
 - check if the trios are in queue waiting room vc
 
 - ## if they are in queue waiting room
