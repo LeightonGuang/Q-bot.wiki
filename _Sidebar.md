@@ -15,19 +15,19 @@
 > > - [stack.js](https://github.com/LeightonGuang/Q-bot/wiki/stack.js)
 > > - [trio.js](https://github.com/LeightonGuang/Q-bot/wiki/trio.js)
 > ### event
-> > - pollButtons.js
+> > - [pollButtons.js](https://github.com/LeightonGuang/Q-bot/wiki/pollButtons.js)
 > ### handlers
 > > ### privateVc
-> > > - newPrivateDuoVc.js
-> > > - newPrivateSquadVc.js
-> > > - newPrivateStackVc.js
-> > > - newPrivateTrioVc.js 
+> > > - [newPrivateDuoVc.js](https://github.com/LeightonGuang/Q-bot/wiki/newPrivateDuoVc.js)
+> > > - [newPrivateSquadVc.js](https://github.com/LeightonGuang/Q-bot/wiki/newPrivateSquadVc.js)
+> > > - [newPrivateStackVc.js](https://github.com/LeightonGuang/Q-bot/wiki/newPrivateStackVc.js)
+> > > - [newPrivateTrioVc.js](https://github.com/LeightonGuang/Q-bot/wiki/newPrivateTrioVc.js)
 > >  ### queueMatchHandler
-> > > - duoRankQueueMatchHandler.js
-> > > - fiveStackRankQueueHandler.js
-> > > - oneVoneQueueHandler.js
-> > > - tenMansQueueMatchHandler.js
-> > > - trioRankQueueMatchHandler.js
+> > > - [duoRankQueueMatchHandler.js](https://github.com/LeightonGuang/Q-bot/wiki/duoRankQueueMatchHandler.js)
+> > > - [fiveStackRankQueueHandler.js](https://github.com/LeightonGuang/Q-bot/wiki/fiveStackRankQueueHandler.js)
+> > > - [oneVoneQueueHandler.js](https://github.com/LeightonGuang/Q-bot/wiki/oneVoneQueueHandler.js)
+> > > - [tenMansQueueMatchHandler.js](https://github.com/LeightonGuang/Q-bot/wiki/tenMansQueueMatchHandler.js)
+> > > - [trioRankQueueMatchHandler.js](https://github.com/LeightonGuang/Q-bot/wiki/trioRankQueueMatchHandler.js)
 > ### utils
 > > - [updateQueueEmbed.js](https://github.com/LeightonGuang/Q-bot/wiki/updateQueueEmbed.js)
 > > - [writeToFile.js](https://github.com/LeightonGuang/Q-bot/wiki/writeToFile.js)
