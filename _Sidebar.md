@@ -2,7 +2,6 @@
 
 ## src
 ### commands
-- [dequeue.js](https://github.com/LeightonGuang/Q-bot/wiki/dequeue.js)
 - [duo.js](https://github.com/LeightonGuang/Q-bot/wiki/duo.js)
 - [help.js](https://github.com/LeightonGuang/Q-bot/wiki/help.js)
 - [mod-help.js](https://github.com/LeightonGuang/Q-bot/wiki/mod-help.js)
