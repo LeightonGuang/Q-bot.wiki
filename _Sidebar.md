@@ -1,12 +1,6 @@
 # Code Structure
 
 ## src
-- [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
-- [data.json](https://github.com/LeightonGuang/Q-bot/wiki/data.json)
-- [delete-all-commands.js](https://github.com/LeightonGuang/Q-bot/wiki/delete-all-commands.js)
-- [deploy-commands.js](https://github.com/LeightonGuang/Q-bot/wiki/deploy-commands.js)
-- [index.js](https://github.com/LeightonGuang/Q-bot/wiki/index.js)
-
 > ### commands
 > - [duo.js](https://github.com/LeightonGuang/Q-bot/wiki/duo.js)
 > - [help.js](https://github.com/LeightonGuang/Q-bot/wiki/help.js)
@@ -34,6 +28,11 @@
 > > - oneVoneQueueHandler.js
 > > - tenMansQueueMatchHandler.js
 > > - trioRankQueueMatchHandler.js
-# utils
-- [updateQueueEmbed.js](https://github.com/LeightonGuang/Q-bot/wiki/updateQueueEmbed.js)
-- [writeToFile.js](https://github.com/LeightonGuang/Q-bot/wiki/writeToFile.js)
+> ### utils
+> - [updateQueueEmbed.js](https://github.com/LeightonGuang/Q-bot/wiki/updateQueueEmbed.js)
+> - [writeToFile.js](https://github.com/LeightonGuang/Q-bot/wiki/writeToFile.js)
+- [.env](https://github.com/LeightonGuang/Q-bot/wiki/.env)
+- [data.json](https://github.com/LeightonGuang/Q-bot/wiki/data.json)
+- [delete-all-commands.js](https://github.com/LeightonGuang/Q-bot/wiki/delete-all-commands.js)
+- [deploy-commands.js](https://github.com/LeightonGuang/Q-bot/wiki/deploy-commands.js)
+- [index.js](https://github.com/LeightonGuang/Q-bot/wiki/index.js)
