@@ -25,7 +25,7 @@
 > - pollButtons.js
 
 > ### handlers
-> #### privateVc
+> > #### privateVc
 > > - newPrivateDuoVc.js
 > > - newPrivateSquadVc.js
 > > - newPrivateStackVc.js
