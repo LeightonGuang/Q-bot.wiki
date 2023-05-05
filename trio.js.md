@@ -11,7 +11,7 @@ This command is for people to start a private trio vc.
 
 - if they are in queue waiting room
 > - send an invite in queue-notification.
-> - members invited will have to click on accept to start the private vc.
+> - members invited will have to click on [accept] to start the private vc.
 > - if any members declined, the invite will be automatically deleted.
 
 - if they are not in queue waiting room
