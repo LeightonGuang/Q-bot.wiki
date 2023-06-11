@@ -1,3 +1,18 @@
+- queueEmbedId
+> - the id of the queue embed
+
+- duoRankList - unratedList
+> - the list of all the queue that people are queueing
+
+- vcInvite
+> - people who are invited to join custom vc
+
+- customLobby
+> - all the active custom vc lobby that are in the server at the moment
+
+- playerList
+> - list of all the players info
+
 ```
 {
   "queueEmbedId": "0123456789876543210",
